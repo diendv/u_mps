@@ -2,6 +2,36 @@
   "v": 1,
   "items": [
     {
+      "maWeb": 26120201,
+      "nenTang": "android",
+      "khoaVo": "1.0.295+502",
+      "url": "https://github.com/diendv/u_mps/releases/download/r26120201/p.bin",
+      "sha256": "7b88c99b6f1946df6d34bac4d37090a36996b1b12ab9c29d10a3df9dba666375",
+      "sig": "eT2N+3qDQAj1Bk+o8C2jGn5UNG9WAigfKITakDvHfS3UomQaKG/eBaWVZonwjR+f/b1uHjFn9cRZUDkNS/tOqrJOuQ8aInycdGtYLu3Yhn/haqAQ4MU2va6GSqDrPVG/DLbUQckCtCA7MVciHAiX6CtVQt42EzMjth+d23braesT339S16Q+rKm6P+t+FE2WkmOldsGC/woAMbD4ttibK5uVH3CC49xpMXl8qpCF4Fha8sm5bpn2LsVJ2FfpNqQeHtwMTwq3cFgvO+KrJFobEYKqP931b61XGxZb+dms9suA4cVCIxQZe/q8z4M8jOMiUzRjqHwZSJO14derXxpRfw==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26120201,
+      "nenTang": "iosInhouse",
+      "khoaVo": "1.0.295+500",
+      "url": "https://github.com/diendv/u_mps/releases/download/r26120201/p.bin",
+      "sha256": "7b88c99b6f1946df6d34bac4d37090a36996b1b12ab9c29d10a3df9dba666375",
+      "sig": "eT2N+3qDQAj1Bk+o8C2jGn5UNG9WAigfKITakDvHfS3UomQaKG/eBaWVZonwjR+f/b1uHjFn9cRZUDkNS/tOqrJOuQ8aInycdGtYLu3Yhn/haqAQ4MU2va6GSqDrPVG/DLbUQckCtCA7MVciHAiX6CtVQt42EzMjth+d23braesT339S16Q+rKm6P+t+FE2WkmOldsGC/woAMbD4ttibK5uVH3CC49xpMXl8qpCF4Fha8sm5bpn2LsVJ2FfpNqQeHtwMTwq3cFgvO+KrJFobEYKqP931b61XGxZb+dms9suA4cVCIxQZe/q8z4M8jOMiUzRjqHwZSJO14derXxpRfw==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26120201,
+      "nenTang": "iosAppStore",
+      "khoaVo": "1.0.295+501",
+      "url": "https://github.com/diendv/u_mps/releases/download/r26120201/p.bin",
+      "sha256": "7b88c99b6f1946df6d34bac4d37090a36996b1b12ab9c29d10a3df9dba666375",
+      "sig": "eT2N+3qDQAj1Bk+o8C2jGn5UNG9WAigfKITakDvHfS3UomQaKG/eBaWVZonwjR+f/b1uHjFn9cRZUDkNS/tOqrJOuQ8aInycdGtYLu3Yhn/haqAQ4MU2va6GSqDrPVG/DLbUQckCtCA7MVciHAiX6CtVQt42EzMjth+d23braesT339S16Q+rKm6P+t+FE2WkmOldsGC/woAMbD4ttibK5uVH3CC49xpMXl8qpCF4Fha8sm5bpn2LsVJ2FfpNqQeHtwMTwq3cFgvO+KrJFobEYKqP931b61XGxZb+dms9suA4cVCIxQZe/q8z4M8jOMiUzRjqHwZSJO14derXxpRfw==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
       "maWeb": 26112802,
       "nenTang": "android",
       "khoaVo": "1.0.295+502",
@@ -268,36 +298,6 @@
       "url": "https://github.com/diendv/u_mps/releases/download/r26111101/p.bin",
       "sha256": "c4a4e308ae62696ce23e60431e8b3af25b36799e86b602ad5005dca2e757caa3",
       "sig": "mAGPwE6c3Nng+SI5vXsjR4JZjHlY7XltPrTYB8PGrTryxmTvvfyi4zZa/5Op3TADdA1fG4zaaLopPMF7Sf9WS4V1C/Ilq26wZ0aXixxkiKuduoEqZa3ih0DQb51Zr6eqgOsSLB6idQlffGKsOjxOmBnl0n3XeUZ4NlWwRXihdwI5GzNqLBqIf9l16mHaT/olhLOPseDQDNzbA8PeC7tbgYNyrA3SoNVuS4ZlF3A/upZoO/CGZFwiML3Blo+4A6pVx7sX37jD0hSKKAJkY+EIElSu/28ZnxVOr5RFcXEjBUAP5zmKYm4emJPnw9qvxhW0dgY677H/6JEbbbiYNXIqDg==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26110502,
-      "nenTang": "android",
-      "khoaVo": "1.0.295+502",
-      "url": "https://github.com/diendv/u_mps/releases/download/r26110502/p.bin",
-      "sha256": "bbc10365e481889c498ee44048d7759c60dd3e06e8104a4c6b5d4b2ff4b5f8a7",
-      "sig": "Vf687VDTvQqoHjcA2+9KOUZvK6WuEynwdBAhYLmAzpvYj5EeNl04r+obo53PLUsNtzX2PnePDy1rZHPWGaJunotpl3u9pBKd/b5aXK16GYi+8N8F2MrRMQizenQbSou0dm83GEliFsanGnh2E+vTLM3QXOz67vKp7vZ4XODuuc2GzTQ3k3EHwgxkuMWts0HYo7OcMcvqgi8cOzg1AS62JIR5Tfmmbz8q9jxXD6+a/u+oHjIhDGvUwgF7Z3w8zNRoy6BULbCQRDI+KvzbntnNX2pauKC1xEJl37X4zmKy6MoWO7cmQlsNlWSiXxSQBVgMn7suVFE3RP83LCO1454epA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26110502,
-      "nenTang": "iosInhouse",
-      "khoaVo": "1.0.295+500",
-      "url": "https://github.com/diendv/u_mps/releases/download/r26110502/p.bin",
-      "sha256": "bbc10365e481889c498ee44048d7759c60dd3e06e8104a4c6b5d4b2ff4b5f8a7",
-      "sig": "Vf687VDTvQqoHjcA2+9KOUZvK6WuEynwdBAhYLmAzpvYj5EeNl04r+obo53PLUsNtzX2PnePDy1rZHPWGaJunotpl3u9pBKd/b5aXK16GYi+8N8F2MrRMQizenQbSou0dm83GEliFsanGnh2E+vTLM3QXOz67vKp7vZ4XODuuc2GzTQ3k3EHwgxkuMWts0HYo7OcMcvqgi8cOzg1AS62JIR5Tfmmbz8q9jxXD6+a/u+oHjIhDGvUwgF7Z3w8zNRoy6BULbCQRDI+KvzbntnNX2pauKC1xEJl37X4zmKy6MoWO7cmQlsNlWSiXxSQBVgMn7suVFE3RP83LCO1454epA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26110502,
-      "nenTang": "iosAppStore",
-      "khoaVo": "1.0.295+501",
-      "url": "https://github.com/diendv/u_mps/releases/download/r26110502/p.bin",
-      "sha256": "bbc10365e481889c498ee44048d7759c60dd3e06e8104a4c6b5d4b2ff4b5f8a7",
-      "sig": "Vf687VDTvQqoHjcA2+9KOUZvK6WuEynwdBAhYLmAzpvYj5EeNl04r+obo53PLUsNtzX2PnePDy1rZHPWGaJunotpl3u9pBKd/b5aXK16GYi+8N8F2MrRMQizenQbSou0dm83GEliFsanGnh2E+vTLM3QXOz67vKp7vZ4XODuuc2GzTQ3k3EHwgxkuMWts0HYo7OcMcvqgi8cOzg1AS62JIR5Tfmmbz8q9jxXD6+a/u+oHjIhDGvUwgF7Z3w8zNRoy6BULbCQRDI+KvzbntnNX2pauKC1xEJl37X4zmKy6MoWO7cmQlsNlWSiXxSQBVgMn7suVFE3RP83LCO1454epA==",
       "batBuoc": false,
       "ghiChu": "Update 1 số tiện ích mới"
     }
